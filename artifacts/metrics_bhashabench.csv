@@ -1,0 +1,2 @@
+method,overall_accuracy,n_evaluated,acc_EN,acc_HI,acc_medium,acc_hard,acc_easy
+TF-IDF baseline,0.256,500,0.2491,0.2657,0.2934,0.2473,0.2061

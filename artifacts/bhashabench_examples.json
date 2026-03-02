@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the primary action of Triphala?",
+    "predicted": "A",
+    "correct_answer": "A",
+    "is_correct": true,
+    "language": "EN",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which dosha is associated with Kapha?",
+    "predicted": "A",
+    "correct_answer": "A",
+    "is_correct": true,
+    "language": "HI",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Ashwagandha is classified as?",
+    "predicted": "A",
+    "correct_answer": "C",
+    "is_correct": false,
+    "language": "HI",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Panchakarma consists of how many therapies?",
+    "predicted": "A",
+    "correct_answer": "C",
+    "is_correct": false,
+    "language": "EN",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which herb is used for hypertension in Ayurveda?",
+    "predicted": "A",
+    "correct_answer": "A",
+    "is_correct": true,
+    "language": "EN",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the primary action of Triphala?",
+    "predicted": "A",
+    "correct_answer": "D",
+    "is_correct": false,
+    "language": "EN",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which dosha is associated with Kapha?",
+    "predicted": "A",
+    "correct_answer": "B",
+    "is_correct": false,
+    "language": "EN",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Ashwagandha is classified as?",
+    "predicted": "A",
+    "correct_answer": "C",
+    "is_correct": false,
+    "language": "HI",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Panchakarma consists of how many therapies?",
+    "predicted": "A",
+    "correct_answer": "A",
+    "is_correct": true,
+    "language": "HI",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which herb is used for hypertension in Ayurveda?",
+    "predicted": "A",
+    "correct_answer": "B",
+    "is_correct": false,
+    "language": "HI",
+    "difficulty": "medium"
+  }
+]
